@@ -1,6 +1,220 @@
 {
-  "_appWrittenAt": 1794833145829,
+  "_appWrittenAt": 1795853076833,
   "entries": [
+    {
+      "roastDate": "2026-10-19",
+      "frozenDate": "",
+      "thawDate": "",
+      "kitId": "home-pour-over",
+      "origin": "Costa Rica",
+      "region": "Tarrazú, West Valley",
+      "process": "Anaerobic Washed",
+      "roastLevel": "",
+      "roaster": "Red Fawn Coffee Roasters",
+      "flavorNotes": "Hibiscus, floral, cherry, chocolate, honey",
+      "grindSetting": "22",
+      "grinder": "Timemore Sculptor 064S",
+      "doseIn": 20,
+      "yieldOut": 340,
+      "timeSeconds": 0,
+      "temperature": 95,
+      "rating": 2.5,
+      "dialStatus": "dialed",
+      "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": false,
+      "isChoice": false,
+      "isEarlyEntry": false,
+      "tags": [
+        "not well responding"
+      ],
+      "dialEase": "hard",
+      "dialStability": "unstable",
+      "filterPours": [
+        {
+          "phase": 1,
+          "targetGrams": 60,
+          "startSeconds": 0
+        },
+        {
+          "phase": 2,
+          "targetGrams": 340,
+          "startSeconds": 45
+        }
+      ],
+      "coffeeUrl": "",
+      "coffeeDescription": "Label: Red Fawn Coffee Roasters (Faring s.r.o., Trnava, Slovakia), redfawn.sk. Humming Bird, Tarrazú, West Valley, Costa Rica; producer San Ramón, Café de Altura. Caturra & Catuai. Yeast Anaerobic Washed. Roaster notes hibiscus, floral, cherry, chocolate, honey. Omni roast (marked for filter and espresso). 250 g; roasted 19.10.2026, best before 19.10.2027.",
+      "notes": "Brewed at about 4 weeks. Home V60, one-and-done, Sculptor 064S, 20 g dose; 60 g bloom for 45 s, then a single pour. Brews: (1) 22, 320 g, 95 C: flat; cherry when hot, cherry and honey as it cools; not full, no acidity, hibiscus and florals missing, washed aftertaste. (2) 20, 320 g, 97 C: hollow and flat. (3) 18, 320 g, 97 C: bitter, flavorless. (4) 22, 320 g, 97 C: more honey, hibiscus gone. (5) 22, 340 g, 95 C: best version; perfumy hibiscus and honey, mainly when cooler; cherry missing. (6) 22, 330 g, 95 C: 'everything and nothing'; full and hollow at the same time; no clear notes. No defects, but no stable sweet spot. Best recipe: 20 g to 340 g, 95 C, Sculptor 22. Would not buy again.",
+      "review": "Notes trade off rather than combine: hotter brings honey and hides the hibiscus, less water gives cherry, more water gives perfume. Unbalanced and fragile; small recipe changes collapse clarity instead of shifting the flavour, and only 1–2 genuinely good cups across the bag.",
+      "variety": "Caturra, Catuai",
+      "producer": "San Ramón, Café de Altura",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1794830400000-redfawn-humming-bird",
+      "date": "2026-11-16",
+      "coffeeName": "Humming Bird",
+      "brewMethods": [
+        "Pour Over"
+      ]
+    },
+    {
+      "roastDate": "2026-10-21",
+      "frozenDate": "",
+      "thawDate": "",
+      "kitId": "home-pour-over",
+      "origin": "Colombia",
+      "region": "",
+      "process": "Experimental",
+      "roastLevel": "",
+      "roaster": "Nesu",
+      "flavorNotes": "Ginger lemonade, white grape, lavender, honey",
+      "grindSetting": "22",
+      "grinder": "Timemore Sculptor 064S",
+      "doseIn": 20,
+      "yieldOut": 340,
+      "timeSeconds": 0,
+      "temperature": 96,
+      "rating": 5,
+      "dialStatus": "dialed",
+      "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": true,
+      "isChoice": true,
+      "isEarlyEntry": false,
+      "tags": [
+        "funky",
+        "interesting",
+        "complex"
+      ],
+      "dialEase": "easy",
+      "dialStability": "stable",
+      "filterPours": [
+        {
+          "phase": 1,
+          "targetGrams": 60,
+          "startSeconds": 0
+        },
+        {
+          "phase": 2,
+          "targetGrams": 340,
+          "startSeconds": 45
+        }
+      ],
+      "coffeeUrl": "",
+      "coffeeDescription": "Label: Nesu (SmetanaQ Cafe & Bistro s.r.o., Smetanovo nábřeží 334/4, Prague 1), @nesu.coffee. Maragesha, Colombia. Thermal Shock Washed. Roaster notes ginger lemonade, white grape, lavender, honey. Filter roast. 125 g; roasted 21.10.2026.",
+      "notes": "Brewed at about 4–5 weeks; 125 g bag, about 6 brews, finished in about 2 days. Home V60, one-and-done, Sculptor 064S, 20 g dose; 60 g bloom for 45 s, then a single pour. Brews: (1) 22, 330 g, 96 C: all roaster notes present and clearly separated on the first try; ginger up front, then lavender, with honey sweetness and white grape; light and clean, no buildup from sip to sip. (2) 22, 340 g, 96 C: best; full balance, ginger lemonade in the first half, lavender in the second, honey and white grape underneath. Responds predictably to small changes. The stability and ease earn the 5/5: earlier near-5 coffees needed many dial-ins and only a few cups hit the mark. Best recipe: 20 g to 340 g, 96 C, Sculptor 22. Buy again (local Prague roaster); recommend to anyone curious.",
+      "review": "Best coffee so far: analytical from the very first cup, with ginger lemonade, then lavender, with honey and white grape underneath, in clear phases. Funky and nothing like typical coffee, but fascinating even if you dislike those flavours. Extremely easy to dial and stable across the bag; every cup was excellent.",
+      "variety": "Maragesha",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1795348800000-nesu-maragesha",
+      "date": "2026-11-22",
+      "coffeeName": "Maragesha",
+      "brewMethods": [
+        "Pour Over"
+      ]
+    },
+    {
+      "roastDate": "2026-10-18",
+      "frozenDate": "",
+      "thawDate": "",
+      "kitId": "home-pour-over",
+      "origin": "Colombia",
+      "region": "Pitalito",
+      "process": "Natural",
+      "roastLevel": "",
+      "roaster": "Enklawa",
+      "flavorNotes": "",
+      "grindSetting": "22",
+      "grinder": "Timemore Sculptor 064S",
+      "doseIn": 20,
+      "yieldOut": 330,
+      "timeSeconds": 0,
+      "temperature": 93,
+      "rating": 3,
+      "dialStatus": "dialed",
+      "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": true,
+      "isChoice": false,
+      "isEarlyEntry": false,
+      "tags": [
+        "interesting",
+        "crowd-pleaser"
+      ],
+      "dialEase": "easy",
+      "dialStability": "stable",
+      "filterPours": [
+        {
+          "phase": 1,
+          "targetGrams": 60,
+          "startSeconds": 0
+        },
+        {
+          "phase": 2,
+          "targetGrams": 330,
+          "startSeconds": 45
+        }
+      ],
+      "coffeeUrl": "",
+      "coffeeDescription": "Label: Enklawa, Wrocławska Palarnia Kawy (Wrocław, Poland), enklawakawa.pl; roasted by Jarosław Puzio. El Diviso, Nestor Lasso, Pitalito, Colombia, 1900 m. Gesha. Natural. No roaster notes printed on the bag. Filter roast. 200 g; roasted 18.10.2026.",
+      "notes": "Home V60, one-and-done, Sculptor 064S (grind 22 assumed), 20 g dose; 60 g bloom for 45 s, then a single pour. Brews: 20 g, 330 g, 93 C: main recipe; good, easy, flavorful. 20 g, 340 g, 93 C: tried a few times; not much difference from 330 g. Tastes much the same across small recipe changes. Everyone who tried it found it interesting. Best recipe: 20 g to 330 g, 93 C, Sculptor 22. Would buy again as a reliable, pure Gesha, but not a top pick. Bag finished.",
+      "review": "Pure, unadorned natural Gesha: jasmine and tea-like notes, occasionally hay, like a raw natural tea. Never harsh and very forgiving, but nothing funky or extra on top of the base Gesha character, so little wow next to other recent coffees. A clean, honest Gesha baseline.",
+      "variety": "Gesha",
+      "producer": "Nestor Lasso",
+      "farm": "El Diviso",
+      "altitude": "1900 m",
+      "id": "d-1795089600000-enklawa-el-diviso-gesha",
+      "date": "2026-11-19",
+      "coffeeName": "El Diviso Gesha",
+      "brewMethods": [
+        "Pour Over"
+      ]
+    },
+    {
+      "roastDate": "2026-05-12",
+      "frozenDate": "",
+      "thawDate": "",
+      "kitId": "home-pour-over",
+      "origin": "Tanzania",
+      "region": "Mbozi",
+      "process": "Washed",
+      "roastLevel": "",
+      "roaster": "Putovní Pražírna",
+      "flavorNotes": "Peanuts, citrus, jasmine",
+      "grindSetting": "",
+      "grinder": "",
+      "doseIn": 0,
+      "yieldOut": 0,
+      "timeSeconds": 0,
+      "temperature": 0,
+      "rating": 0,
+      "dialStatus": "abandoned",
+      "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": false,
+      "isChoice": false,
+      "isEarlyEntry": false,
+      "tags": [],
+      "dialEase": null,
+      "dialStability": null,
+      "filterPours": [],
+      "coffeeUrl": "",
+      "coffeeDescription": "Label: Putovní pražírna, putovniprazirna.cz. Korongo, Mbozi, Tanzania, 1600–1900 m. Blue Mountain / Bourbon. Fully washed. Roaster notes peanuts, citrus, jasmine. 250 g paper (kraft) bag; roasted 12.05.2026, best before 12.11.2026.",
+      "notes": "Stored frozen, but already past its prime when opened: about 6.5 months from roast, past best-before; the paper bag gave little protection in the freezer. Home V60. Brews: (1) 330 g, 96 C: disgusting; bitter, harsh, rough, ashy, burnt, hardly any flavor. (2) 310 g, 89 C: milder, but still harsh, muddled and flavorless. Abandoned, not rated; the rest goes to cold brew.",
+      "review": "Harsh, bitter, ashy and burnt with hardly any flavour; lowering the temperature only took the edge off. The harshness came from the aged beans (past best-before, likely a more developed roast), not the recipe. Abandoned; the rest goes to cold brew.",
+      "variety": "Blue Mountain, Bourbon",
+      "producer": "",
+      "farm": "",
+      "altitude": "1600–1900 m",
+      "id": "d-1795608000000-putovni-korongo",
+      "date": "2026-11-25",
+      "coffeeName": "Korongo",
+      "brewMethods": [
+        "Pour Over"
+      ]
+    },
     {
       "roastDate": "",
       "frozenDate": "",
