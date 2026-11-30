@@ -1,6 +1,64 @@
 {
-  "_appWrittenAt": 1795853076833,
+  "_appWrittenAt": 1796076476629,
   "entries": [
+    {
+      "roastDate": "",
+      "frozenDate": "",
+      "thawDate": "",
+      "kitId": "home-pour-over",
+      "origin": "Colombia",
+      "region": "Palestina, Caldas",
+      "process": "Honey",
+      "roastLevel": "",
+      "roaster": "Finca Lab",
+      "flavorNotes": "Yellow fruits, molasses, whisky cream, Baileys, Oreo cookie",
+      "grindSetting": "22",
+      "grinder": "Timemore Sculptor 064S",
+      "doseIn": 20,
+      "yieldOut": 320,
+      "timeSeconds": 0,
+      "temperature": 93,
+      "rating": 3.5,
+      "dialStatus": "dialed",
+      "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": false,
+      "isChoice": false,
+      "isEarlyEntry": false,
+      "tags": [
+        "funky",
+        "complex",
+        "interesting"
+      ],
+      "dialEase": "easy",
+      "dialStability": "stable",
+      "filterPours": [
+        {
+          "phase": 1,
+          "targetGrams": 60,
+          "startSeconds": 0
+        },
+        {
+          "phase": 2,
+          "targetGrams": 320,
+          "startSeconds": 45
+        }
+      ],
+      "coffeeUrl": "",
+      "coffeeDescription": "Label: Finca Lab (www.finca.shop), Regionals collection 26, roasted by Altura Co Roasters, 189 rue d'Aubervilliers, 75018 Paris. Whisky Castle, Castillo Honey. Growers: Neighbors; tropical volcanic soil. Finca Guayacana, Palestina, Caldas, Colombia, 1760 m. Castillo. Process by Sebastián Pinzón: picked cherries fermented (floats removed), 48 h anaerobic, then depulped and fermented in closed bags with pH control; after drying, whisky-infused for 3 months in Bruges. Marked near the experimental end of the traditional–experimental scale. Roaster notes: yellow fruits, molasses, whisky cream, Baileys, Oreo cookie, mild acidity, sweet aftertaste. Roast date field left blank on the label.",
+      "notes": "Bought at Coffee Festival Prague, mid-October 2026; roast date not printed (likely mid-October). Home V60, one-and-done, Sculptor 064S (22), 20 g dose; 60 g bloom for 45 s, then a single pour. Brews: (1) 20 g, 320 g, 93 C: main recipe. (2) 20 g, 330 g, 93 C: very whisky-forward; the whisky lingers in the throat. (3) 20 g, 310 g, 93 C: a bit stronger; overall little difference between 310 and 330 g. Gives everything straight away; recipe changes barely matter. A great experiment for anyone who wants to try something truly unusual. Best recipe: 20 g to 320 g, 93 C, Sculptor 22. Very good and interesting, but wouldn't buy again for regular drinking. Both Finca Lab Colombians so far (Funky Gem Gesha, Whisky Castle) were very high quality and delivered their full profile immediately. Bag finished.",
+      "review": "Extremely whisky-flavoured with almost nothing else: like drinking hot whisky, heavy, warming and alcoholic-feeling, and genuinely whisky rather than the cheap rum flavour of infused espressos. Complex within its whisky theme, high quality and very easy to brew, but funky and wild, not a crowd-pleaser or an everyday coffee.",
+      "variety": "Castillo",
+      "producer": "Neighbors",
+      "farm": "Finca Guayacana",
+      "altitude": "1760 m",
+      "id": "d-1795694400000-fincalab-whisky-castle",
+      "date": "2026-11-26",
+      "coffeeName": "Whisky Castle",
+      "brewMethods": [
+        "Pour Over"
+      ]
+    },
     {
       "roastDate": "2026-10-19",
       "frozenDate": "",
