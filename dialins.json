@@ -1,5 +1,5 @@
 {
-  "_appWrittenAt": 1796589582370,
+  "_appWrittenAt": 1796589585185,
   "entries": [
     {
       "roastDate": "2026-06-17",
@@ -1847,16 +1847,15 @@
       ]
     },
     {
-      "id": "d-1744488000000-mc-nic01",
-      "date": "2026-04-23",
       "roastDate": "2026-03-09",
+      "frozenDate": "",
+      "thawDate": "",
       "kitId": "office-pour-over",
-      "coffeeName": "Nicaragua El Progreso",
-      "roaster": "Mamacoffee",
       "origin": "Nicaragua",
       "region": "El Progreso",
       "process": "Anaerobic Natural",
       "roastLevel": "Light",
+      "roaster": "Mamacoffee",
       "flavorNotes": "Rum, nougat, fermented pear — rum-forward, not for everyone",
       "grindSetting": "20 (Encore)",
       "grinder": "Baratza Encore ESP",
@@ -1867,12 +1866,16 @@
       "rating": 1,
       "dialStatus": "dialed",
       "beanLocation": "open",
+      "experimenting": false,
       "wouldBuy": false,
       "isChoice": false,
+      "isEarlyEntry": false,
       "tags": [
         "funky",
         "interesting"
       ],
+      "dialEase": "easy",
+      "dialStability": "stable",
       "filterPours": [
         {
           "phase": 1,
@@ -1898,15 +1901,17 @@
       "coffeeUrl": "https://www.mamacoffee.cz",
       "coffeeDescription": "Mamacoffee — Nicaragua El Progreso. Anaerobic natural. Producers: Norlan a Uriel Chavarría. Flavor: rum, nougat, fermented pear. Acidity: sweet, medium. 250g. Roasted 09.03.2026. Mamacoffee Direct project.",
       "notes": "Office pour-over, Baratza Encore ESP. Grind 20, 20g/300ml, 92C, bloom 40g/45s, phases 2+3 slow, phase 4 fast, 3:10. Clean extraction, dialed correctly on first shot. Coffee delivers exactly what bag describes — strongly rum-forward, hint of pear sweetness at start, rum dominates throughout, no aftertaste. Technically well executed but completely outside personal palate. Colleague coffee. Would not drink again.",
+      "review": "",
+      "variety": "",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1744488000000-mc-nic01",
+      "date": "2026-04-23",
+      "coffeeName": "El Progreso",
       "brewMethods": [
         "Pour Over"
-      ],
-      "dialEase": "easy",
-      "dialStability": "stable",
-      "frozenDate": "",
-      "thawDate": "",
-      "experimenting": false,
-      "isEarlyEntry": false
+      ]
     },
     {
       "id": "d-1744401600000-101-eth01",
