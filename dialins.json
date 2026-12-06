@@ -1,5 +1,5 @@
 {
-  "_appWrittenAt": 1796589613986,
+  "_appWrittenAt": 1796589616926,
   "entries": [
     {
       "roastDate": "2026-06-17",
@@ -2643,15 +2643,15 @@
       "filterPours": []
     },
     {
-      "id": "d-1739000000000-ke01",
-      "date": "2026-02-10",
+      "roastDate": "2026-01-05",
+      "frozenDate": "",
+      "thawDate": "",
       "kitId": "home-pour-over",
-      "coffeeName": "Kenya Kainamui AA",
-      "roaster": "Pikolo",
       "origin": "Kenya",
       "region": "Kainamui",
       "process": "Washed",
       "roastLevel": "Light",
+      "roaster": "Pikolo",
       "flavorNotes": "Rhubarb, blackcurrant",
       "grindSetting": "10.0",
       "grinder": "Timemore Sculptor 064S",
@@ -2660,24 +2660,17 @@
       "timeSeconds": 195,
       "temperature": 90,
       "rating": 3,
-      "coffeeUrl": "https://kafepikola.cz",
-      "coffeeDescription": "Pikolo — specialty roastery from Šumperk, Jeseniky mountains. Kenya Kainamui AA — washed process, grade AA, Kirinyaga region. Varietal: SL28, SL34. Flavor: rhubarb, blackcurrant. Roasted 5.1.2026.",
-      "notes": "V60 filter, home setup (Timemore Sculptor 064S). 18g/300ml (1:16.7), 90C, bloom 45g/40-45s. Best at 90C vs 92C — 92C compressed acidity into blunt rhubarb, 90C gave sharper cleaner red currant forward. High clarity, bright structured acidity, very responsive to temperature changes.",
       "dialStatus": "dialed",
-      "experimenting": false,
       "beanLocation": "empty",
-      "dialEase": "easy",
-      "dialStability": "stable",
-      "brewMethods": [
-        "Pour Over"
-      ],
-      "isEarlyEntry": false,
-      "roastDate": "2026-01-05",
+      "experimenting": false,
       "wouldBuy": false,
       "isChoice": false,
+      "isEarlyEntry": false,
       "tags": [
         "interesting"
       ],
+      "dialEase": "easy",
+      "dialStability": "stable",
       "filterPours": [
         {
           "phase": 1,
@@ -2695,8 +2688,20 @@
           "startSeconds": 120
         }
       ],
-      "frozenDate": "",
-      "thawDate": ""
+      "coffeeUrl": "https://kafepikola.cz",
+      "coffeeDescription": "Pikolo — specialty roastery from Šumperk, Jeseniky mountains. Kenya Kainamui AA — washed process, grade AA, Kirinyaga region. Varietal: SL28, SL34. Flavor: rhubarb, blackcurrant. Roasted 5.1.2026.",
+      "notes": "V60 filter, home setup (Timemore Sculptor 064S). 18g/300ml (1:16.7), 90C, bloom 45g/40-45s. Best at 90C vs 92C — 92C compressed acidity into blunt rhubarb, 90C gave sharper cleaner red currant forward. High clarity, bright structured acidity, very responsive to temperature changes.",
+      "review": "",
+      "variety": "",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1739000000000-ke01",
+      "date": "2026-02-10",
+      "coffeeName": "Kainamui AA",
+      "brewMethods": [
+        "Pour Over"
+      ]
     },
     {
       "id": "d-1738200000000-em01",
