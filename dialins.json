@@ -1,5 +1,5 @@
 {
-  "_appWrittenAt": 1796589611045,
+  "_appWrittenAt": 1796589613986,
   "entries": [
     {
       "roastDate": "2026-06-17",
@@ -2555,15 +2555,15 @@
       ]
     },
     {
-      "id": "d-1740000000000-mia-cr01",
-      "date": "2026-02-20",
+      "roastDate": "",
+      "frozenDate": "",
+      "thawDate": "",
       "kitId": "office-espresso",
-      "coffeeName": "Costa Rica Cerro San Luis",
-      "roaster": "Mia Coffee",
       "origin": "Costa Rica",
       "region": "Cerro San Luis",
       "process": "Washed",
       "roastLevel": "Light",
+      "roaster": "Mia Coffee",
       "flavorNotes": "Caramel, panela, sweet stone fruit, very stable",
       "grindSetting": "2.0",
       "grinder": "Eureka Zenith 65E",
@@ -2572,28 +2572,33 @@
       "timeSeconds": 28,
       "temperature": 92,
       "rating": 4,
-      "coffeeUrl": "",
-      "coffeeDescription": "Mia Coffee — Costa Rica Cerro San Luis. Washed process.",
-      "notes": "Office espresso, Eureka Zenith 65E. Grind 2.0, 18g/36g, 28s, 92C. Caramel, panela, sweet stone fruit. Very stable extraction.",
       "dialStatus": "dialed",
-      "experimenting": false,
       "beanLocation": "empty",
-      "dialEase": "easy",
-      "dialStability": "stable",
-      "brewMethods": [
-        "Espresso"
-      ],
-      "isEarlyEntry": false,
+      "experimenting": false,
       "wouldBuy": true,
       "isChoice": false,
+      "isEarlyEntry": false,
       "tags": [
         "interesting",
         "complex"
       ],
-      "frozenDate": "",
-      "thawDate": "",
-      "roastDate": "",
-      "filterPours": []
+      "dialEase": "easy",
+      "dialStability": "stable",
+      "filterPours": [],
+      "coffeeUrl": "",
+      "coffeeDescription": "Mia Coffee — Costa Rica Cerro San Luis. Washed process.",
+      "notes": "Office espresso, Eureka Zenith 65E. Grind 2.0, 18g/36g, 28s, 92C. Caramel, panela, sweet stone fruit. Very stable extraction.",
+      "review": "",
+      "variety": "",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1740000000000-mia-cr01",
+      "date": "2026-02-20",
+      "coffeeName": "Cerro San Luis",
+      "brewMethods": [
+        "Espresso"
+      ]
     },
     {
       "id": "d-1738900000000-ch02",
