@@ -1,5 +1,5 @@
 {
-  "_appWrittenAt": 1796589602328,
+  "_appWrittenAt": 1796589605201,
   "entries": [
     {
       "roastDate": "2026-06-17",
@@ -2381,15 +2381,15 @@
       ]
     },
     {
-      "id": "d-1742860800000-km01",
-      "date": "2026-03-25",
+      "roastDate": "2026-01-22",
+      "frozenDate": "",
+      "thawDate": "",
       "kitId": "office-pour-over",
-      "coffeeName": "Ethiopia Chelbesa",
-      "roaster": "Kmen Coffee Roasters",
       "origin": "Ethiopia",
       "region": "Chelbesa",
       "process": "Washed",
       "roastLevel": "Light",
+      "roaster": "Kmen Coffee Roasters",
       "flavorNotes": "Jasmine, white grapes, bergamot, hidden sweet-bitterness",
       "grindSetting": "20",
       "grinder": "Baratza Encore",
@@ -2398,19 +2398,17 @@
       "timeSeconds": 215,
       "temperature": 91,
       "rating": 3,
-      "coffeeUrl": "https://www.kmencoffee.cz",
-      "coffeeDescription": "Kmen Coffee Roasters — Kmenova spolecnost, roasted in Ceske Budejovice. Ethiopia Chelbesa — washed process. Flavor: green jasmine tea, white grapes, bergamot. 250g filter. Roasted 22.01.2026.",
-      "notes": "V60, office filter setup (Baratza Encore ESP). Dialed in 3 brews. Grind 20 on Encore, 20g/300ml, 91C, bloom 40g/45-50s, four pours targeting 3:30-3:40. Best of both worlds — stronger body with jasmine mainly upfront, fruit notes more hidden and integrated, hidden sweet-bitterness underneath. Clean, balanced, no aftertaste. Started at grind 21 (3:15, cleaner but thinner), found sweet spot at 20 (3:35, better body and edge).",
       "dialStatus": "dialed",
-      "experimenting": false,
       "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": false,
+      "isChoice": false,
+      "isEarlyEntry": false,
+      "tags": [
+        "interesting"
+      ],
       "dialEase": "easy",
       "dialStability": "stable",
-      "brewMethods": [
-        "Pour Over"
-      ],
-      "isEarlyEntry": false,
-      "roastDate": "2026-01-22",
       "filterPours": [
         {
           "phase": 1,
@@ -2433,13 +2431,20 @@
           "startSeconds": 130
         }
       ],
-      "tags": [
-        "interesting"
-      ],
-      "wouldBuy": false,
-      "isChoice": false,
-      "frozenDate": "",
-      "thawDate": ""
+      "coffeeUrl": "https://www.kmencoffee.cz",
+      "coffeeDescription": "Kmen Coffee Roasters — Kmenova spolecnost, roasted in Ceske Budejovice. Ethiopia Chelbesa — washed process. Flavor: green jasmine tea, white grapes, bergamot. 250g filter. Roasted 22.01.2026.",
+      "notes": "V60, office filter setup (Baratza Encore ESP). Dialed in 3 brews. Grind 20 on Encore, 20g/300ml, 91C, bloom 40g/45-50s, four pours targeting 3:30-3:40. Best of both worlds — stronger body with jasmine mainly upfront, fruit notes more hidden and integrated, hidden sweet-bitterness underneath. Clean, balanced, no aftertaste. Started at grind 21 (3:15, cleaner but thinner), found sweet spot at 20 (3:35, better body and edge).",
+      "review": "",
+      "variety": "",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1742860800000-km01",
+      "date": "2026-03-25",
+      "coffeeName": "Chelbesa",
+      "brewMethods": [
+        "Pour Over"
+      ]
     },
     {
       "id": "d-1742860800000-hc01",
