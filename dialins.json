@@ -1,6 +1,62 @@
 {
-  "_appWrittenAt": 1796076476629,
+  "_appWrittenAt": 1796588653686,
   "entries": [
+    {
+      "roastDate": "2026-07-30",
+      "frozenDate": "",
+      "thawDate": "",
+      "kitId": "home-pour-over",
+      "origin": "Blend",
+      "region": "",
+      "process": "Blend",
+      "roastLevel": "",
+      "roaster": "ROST",
+      "flavorNotes": "Juicy pineapple, dark chocolate",
+      "grindSetting": "22",
+      "grinder": "Timemore Sculptor 064S",
+      "doseIn": 20,
+      "yieldOut": 340,
+      "timeSeconds": 0,
+      "temperature": 90,
+      "rating": 1.5,
+      "dialStatus": "dialed",
+      "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": false,
+      "isChoice": false,
+      "isEarlyEntry": false,
+      "tags": [
+        "flat"
+      ],
+      "dialEase": null,
+      "dialStability": null,
+      "filterPours": [
+        {
+          "phase": 1,
+          "targetGrams": 60,
+          "startSeconds": 0
+        },
+        {
+          "phase": 2,
+          "targetGrams": 340,
+          "startSeconds": 45
+        }
+      ],
+      "coffeeUrl": "",
+      "coffeeDescription": "Label: ROST Coffee That Cares (ROST sp. z o.o., Warsaw, Poland), www.rost-warsaw.com. Everyday series. Summer Club Blend; no origins printed. 'Ta kawa to promienie słońca zamknięte w filiżance, idealna do cold brew!' (ideal for cold brew). Flavour profile: soczysty ananas, gorzka czekolada (juicy pineapple, dark chocolate). 250 g. Roast date embossed on the seal (30.07.2026), doubling as the batch number; consume within a year of roasting.",
+      "notes": "Stored in the freezer; brewed at about 4 months from roast. More developed roast (likely medium-dark, not stated on the bag). Home V60, one-and-done, Sculptor 064S, 20 g dose; 60 g bloom for 45 s, then a single pour. Brews: (1) 22, 320 g, 93 C: bitter and flat, no fruit. (2) 22, 340 g, 90 C: best V60; clean, no harshness, pleasant chocolate bitterness in the finish, small sweet hop at the start, then a flat, broad sourness; no pineapple; full but muted, no wow. Cold brew (rest of the bag): 100 g, 1:8, Sculptor 30, 16–18 h in the fridge: extremely sour in many layers (thin and pointy as well as flat and broad), long sour aftertaste lasting 60+ s, no pineapple, nearly undrinkable; grind 30 too coarse (under-extracted), on top of faded beans. Rating 1.5 overall (V60 alone 1.5–2). Not worth buying again at this age. Bag finished.",
+      "review": "Well past any window to show even a glimpse of its intended profile: the best V60 was clean, with a pleasant chocolate bitterness in the finish, then a flat, broad sourness and no pineapple. Notable because a more developed roast should have aged better than a light roast, yet it had nothing left to offer.",
+      "variety": "",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1796040000000-rost-summer-club-blend",
+      "date": "2026-11-30",
+      "coffeeName": "Summer Club Blend",
+      "brewMethods": [
+        "Pour Over"
+      ]
+    },
     {
       "roastDate": "",
       "frozenDate": "",
