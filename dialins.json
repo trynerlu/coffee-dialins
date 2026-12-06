@@ -1,5 +1,5 @@
 {
-  "_appWrittenAt": 1796589625941,
+  "_appWrittenAt": 1796589629043,
   "entries": [
     {
       "roastDate": "2026-06-17",
@@ -1914,16 +1914,15 @@
       ]
     },
     {
-      "id": "d-1744401600000-101-eth01",
-      "date": "2026-04-17",
       "roastDate": "2026-03-27",
+      "frozenDate": "",
+      "thawDate": "",
       "kitId": "home-pour-over",
-      "coffeeName": "Ethiopie Chelbesa",
-      "roaster": "101 Roastery",
       "origin": "Ethiopia",
       "region": "Chelbesa",
       "process": "Washed",
       "roastLevel": "Light",
+      "roaster": "101 Roastery",
       "flavorNotes": "Generic bitter fruitiness — bag describes black tea, flowers, lemon but none present in cup",
       "grindSetting": "14 (Sculptor)",
       "grinder": "Timemore Sculptor 064S",
@@ -1934,11 +1933,15 @@
       "rating": 2,
       "dialStatus": "dialed",
       "beanLocation": "empty",
+      "experimenting": false,
       "wouldBuy": false,
       "isChoice": false,
+      "isEarlyEntry": false,
       "tags": [
         "crowd-pleaser"
       ],
+      "dialEase": "medium",
+      "dialStability": "unstable",
       "filterPours": [
         {
           "phase": 1,
@@ -1964,15 +1967,17 @@
       "coffeeUrl": "https://www.101roastery.cz",
       "coffeeDescription": "101 Roastery (Y-Coffee Group s.r.o.) — Ethiopie Chelbesa. Washed, Heirloom variety. Flavor described as: black tea, flowers, lemon. Filter. 200g. Roasted 27.03.2026.",
       "notes": "Home pour-over, Sculptor 064S. Dialing: grind 15 (4:10-4:20, flat/mild/under-extracted), grind 13 (5:00+, tart/bitter/harsh), grind 14 sweet spot mechanically (3:50, fuller but still bitter fruity). Slow phases 2+3 throughout. Main issue: flavor profile on bag (black tea, flowers, lemon) completely absent — cup delivers generic bitter fruitiness with no clarity, layering or defined notes. Tastes like standard batch brew found anywhere. Girlfriend colleagues found it pleasant (crowd pleaser). Compared to Kmen Chelbesa (★★★) which at least delivered jasmine/bergamot — this delivers nothing interesting. Lowest rated filter coffee so far. Misleading bag description is the main complaint.",
+      "review": "",
+      "variety": "",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1744401600000-101-eth01",
+      "date": "2026-04-17",
+      "coffeeName": "Chelbesa",
       "brewMethods": [
         "Pour Over"
-      ],
-      "dialEase": "medium",
-      "dialStability": "unstable",
-      "frozenDate": "",
-      "thawDate": "",
-      "experimenting": false,
-      "isEarlyEntry": false
+      ]
     },
     {
       "roastDate": "2026-03-25",
