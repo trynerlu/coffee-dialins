@@ -1,5 +1,5 @@
 {
-  "_appWrittenAt": 1796589585185,
+  "_appWrittenAt": 1796589587977,
   "entries": [
     {
       "roastDate": "2026-06-17",
@@ -1975,16 +1975,15 @@
       "isEarlyEntry": false
     },
     {
-      "id": "d-1744315200000-mb-col01",
-      "date": "2026-04-09",
       "roastDate": "2026-03-25",
+      "frozenDate": "",
+      "thawDate": "",
       "kitId": "home-pour-over",
-      "coffeeName": "Kolumbie Huila, Finca Nogales",
-      "roaster": "Merrybeans Pražírna",
       "origin": "Colombia",
       "region": "Huila, Finca Nogales",
       "process": "Washed",
       "roastLevel": "Light",
+      "roaster": "Merrybeans Pražírna",
       "flavorNotes": "Jasmine, chamomile, cherries — candy-like body, long persistent chamomile aftertaste",
       "grindSetting": "14.5 (Sculptor)",
       "grinder": "Timemore Sculptor 064S",
@@ -1995,14 +1994,18 @@
       "rating": 3,
       "dialStatus": "dialed",
       "beanLocation": "empty",
+      "experimenting": false,
       "wouldBuy": false,
       "isChoice": false,
+      "isEarlyEntry": false,
       "tags": [
         "interesting",
         "complex",
         "funky",
         "crowd-pleaser"
       ],
+      "dialEase": "hard",
+      "dialStability": "unstable",
       "filterPours": [
         {
           "phase": 1,
@@ -2028,15 +2031,17 @@
       "coffeeUrl": "https://www.merrybeans.cz",
       "coffeeDescription": "Merrybeans Pražírna — Kolumbie Huila, Finca Nogales. Washed, dried on raised beds. Bourbon Aji variety. 1750g. Flavor: jasmine, chamomile, cherries. 150g. Roasted 25.03.2026.",
       "notes": "Home pour-over, Sculptor 064S. Best recipe: grind 14.5, 20g/300ml, 91C, bloom 40g/45s, phases 2+3 at 3-4g/s slow, phase 4 at 6g/s fast, ~3:30. KEY: brew within first 3-4 days of opening — chamomile compound is extremely volatile. At its best: jasmine opening, candy-like body, strong building chamomile aftertaste intensifying with each sip. Extraction time stays ~3:10 regardless of pour speed variation — coffee density controls drainage more than grind in 14-15 range. Extensive technique experimentation: ultra-slow (1.5-2g/s) = full body but no chamomile; fast phase 2 + slow phase 3 = unbalanced. Sweet spot is consistent 3-4g/s on phases 2+3. Degraded noticeably after day 4-5 of opening on a 150g bag. Rated 4 stars at peak, 2 stars at end — averaged to 3. Small 150g bag a limitation for full dialing.",
+      "review": "",
+      "variety": "",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1744315200000-mb-col01",
+      "date": "2026-04-09",
+      "coffeeName": "Finca Nogales",
       "brewMethods": [
         "Pour Over"
-      ],
-      "dialEase": "hard",
-      "dialStability": "unstable",
-      "frozenDate": "",
-      "thawDate": "",
-      "experimenting": false,
-      "isEarlyEntry": false
+      ]
     },
     {
       "roastDate": "2026-02-24",
