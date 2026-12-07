@@ -1,6 +1,64 @@
 {
-  "_appWrittenAt": 1796589629043,
+  "_appWrittenAt": 1796660931773,
   "entries": [
+    {
+      "roastDate": "2026-06-22",
+      "frozenDate": "",
+      "thawDate": "",
+      "kitId": "home-pour-over",
+      "origin": "Indonesia",
+      "region": "Sumatra (Simalem) + East Java (Argopuro)",
+      "process": "Experimental",
+      "roastLevel": "Medium-Light",
+      "roaster": "Coffeein",
+      "flavorNotes": "Peach, mandarins, tropical fruit, caramel, cane sugar",
+      "grindSetting": "22",
+      "grinder": "Timemore Sculptor 064S",
+      "doseIn": 20,
+      "yieldOut": 330,
+      "timeSeconds": 0,
+      "temperature": 93,
+      "rating": 2.5,
+      "dialStatus": "dialed",
+      "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": false,
+      "isChoice": false,
+      "isEarlyEntry": false,
+      "tags": [
+        "funky",
+        "interesting",
+        "not well responding"
+      ],
+      "dialEase": "medium",
+      "dialStability": "unstable",
+      "filterPours": [
+        {
+          "phase": 1,
+          "targetGrams": 60,
+          "startSeconds": 0
+        },
+        {
+          "phase": 2,
+          "targetGrams": 330,
+          "startSeconds": 45
+        }
+      ],
+      "coffeeUrl": "",
+      "coffeeDescription": "Label: Coffeein 'Popeachy Káva' (Flower of Love), 200 g. Blend: Sumatra Simalem Peach Honey + 20% Jáva Flowertron Double Anaerobic. Per the label, the farmer put green coffee into airtight containers with peaches and left it to ferment; Java Argopuro Flowertron from direct-trade farmers. Flavour profile: peach, mandarins, tropical fruit, caramel, cane sugar. 100% arabica. Coffeein Slovensko s.r.o., Šahy, Slovakia (prazirnacoffeein.cz). Roast date 22.06.2026.",
+      "notes": "Home V60, one-and-done (60 g bloom 45 s, then a single pour), Sculptor 064S at 22, 20 g dose; brewed at about 5.5 months from roast. Brews: (1) 330 g, 93 C: best; full body, strong peach like a thick peach tea, sweet tropical fruit around it; flavourful but blurry, not analytical. (2) 340 g, 95 C: flat and burnt, flavour mostly gone. (3) 330 g, 91 C: flavourless and flat. (4) 340 g, 93 C: body gone, only a fruity tail. First dial reached the best state, but it did not respond well to changes. Aroma of the beans and during brewing is amazing (intense peach and fruit) and promises far more than the cup delivers. 200 g bag finished.",
+      "review": "Funky and interesting at its one sweet spot: thick peach tea with sweet tropical fruit around it, flavourful but blurry. Very narrow, since every step away from 330 g / 93 °C turns it muddy, flat or burnt. The aroma promises far more than the cup delivers.",
+      "variety": "",
+      "producer": "",
+      "farm": "",
+      "altitude": "",
+      "id": "d-1796472000000-coffeein-popeachy",
+      "date": "2026-12-05",
+      "coffeeName": "Popeachy",
+      "brewMethods": [
+        "Pour Over"
+      ]
+    },
     {
       "roastDate": "2026-06-17",
       "frozenDate": "",
