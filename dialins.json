@@ -1,6 +1,65 @@
 {
-  "_appWrittenAt": 1796660931773,
+  "_appWrittenAt": 1796909656168,
   "entries": [
+    {
+      "roastDate": "2026-10-27",
+      "frozenDate": "",
+      "thawDate": "",
+      "kitId": "home-pour-over",
+      "origin": "Colombia",
+      "region": "Quindío",
+      "process": "Washed",
+      "roastLevel": "Light",
+      "roaster": "Path",
+      "flavorNotes": "Osmanthus, dried apricot, lychee; floral aroma, velvety texture",
+      "grindSetting": "22",
+      "grinder": "Timemore Sculptor 064S",
+      "doseIn": 20,
+      "yieldOut": 330,
+      "timeSeconds": 0,
+      "temperature": 98,
+      "rating": 3.5,
+      "dialStatus": "dialed",
+      "beanLocation": "empty",
+      "experimenting": false,
+      "wouldBuy": false,
+      "isChoice": false,
+      "isEarlyEntry": false,
+      "tags": [
+        "interesting",
+        "complex",
+        "crowd-pleaser",
+        "well responding"
+      ],
+      "dialEase": "easy",
+      "dialStability": "stable",
+      "filterPours": [
+        {
+          "phase": 1,
+          "targetGrams": 60,
+          "startSeconds": 0
+        },
+        {
+          "phase": 2,
+          "targetGrams": 330,
+          "startSeconds": 45
+        }
+      ],
+      "coffeeUrl": "",
+      "coffeeDescription": "Label: Path, Colombia La Divisa, lot LDWC26, 1,800 masl, 100 g jar. Washed Gesha (100%), region Quindío. Grown by Sebastián Gómez at farm La Divisa: cherries harvested to strict ripeness criteria, floated and hand-sorted; 30 hours of underwater fermentation before pulping; parchment gently washed and dried under temperature-controlled conditions. Aroma: floral. Taste: osmanthus, dried apricot, lychee. Texture: velvety. Roast date 27.10.2026.",
+      "notes": "Home V60, one-and-done (60 g bloom 45 s, then a single pour), Sculptor 064S at 22, 20 g dose; brewed at about 6 weeks from roast. Brews: (1) 330 g, 96 C: exceptional texture, velvety, thick, almost overpowering; honey sweetness; florals and tea notes almost absent; more honey as it cools. (2) 340 g, 98 C: much more floral; velvety body moved to the background; florals and texture both strong, fruit missing. (3) 330 g, 98 C: probably best; similar to 340 g, fruit only blended into the whole, never standing out. Responds clearly to heat: 96 C gives body and honey, 98 C gives florals. Apricot and lychee never showed as distinct notes. Best recipe: 20 g to 330 g, 98 C, Sculptor 22. 100 g jar finished.",
+      "review": "The most velvety, thick cup so far, with honey sweetness. Responds clearly to heat: 96 °C gives body and honey, 98 °C gives florals. Apricot and lychee never showed as distinct notes; floral, velvety and honey rather than fruit-forward, missing the final wow.",
+      "variety": "Gesha",
+      "producer": "Sebastián Gómez",
+      "farm": "La Divisa",
+      "altitude": "1800 masl",
+      "id": "d-1796731200000-path-la-divisa",
+      "date": "2026-12-08",
+      "coffeeName": "La Divisa",
+      "brewMethods": [
+        "Pour Over"
+      ]
+    },
     {
       "roastDate": "2026-06-22",
       "frozenDate": "",
